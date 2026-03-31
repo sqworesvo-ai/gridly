@@ -1,0 +1,19 @@
+<svg width="503" height="503" viewBox="0 0 503 503" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="95" height="95" rx="40" fill="white"/>
+<path d="M0 142C0 119.909 17.9086 102 40 102H55C77.0914 102 95 119.909 95 142V157C95 179.091 77.0914 197 55 197H40C17.9086 197 0 179.091 0 157V142Z" fill="white"/>
+<rect y="205" width="95" height="93" rx="40" fill="white"/>
+<rect y="306" width="95" height="95" rx="40" fill="white"/>
+<rect y="408" width="95" height="95" rx="40" fill="white"/>
+<rect x="102" y="408" width="95" height="95" rx="40" fill="white"/>
+<rect x="408" width="95" height="95" rx="40" fill="white"/>
+<rect x="205" y="408" width="93" height="95" rx="40" fill="white"/>
+<rect x="306" y="408" width="95" height="95" rx="40" fill="white"/>
+<rect x="408" y="408" width="95" height="95" rx="40" fill="white"/>
+<rect x="408" y="306" width="95" height="95" rx="40" fill="white"/>
+<rect x="408" y="205" width="95" height="93" rx="40" fill="white"/>
+<rect x="306" y="205" width="95" height="93" rx="40" fill="white"/>
+<rect x="205" y="205" width="93" height="93" rx="40" fill="white"/>
+<rect x="102" width="95" height="95" rx="40" fill="white"/>
+<rect x="205" width="93" height="95" rx="40" fill="white"/>
+<rect x="306" width="95" height="95" rx="40" fill="white"/>
+</svg>
